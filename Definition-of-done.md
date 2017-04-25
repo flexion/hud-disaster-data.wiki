@@ -1,6 +1,3 @@
-Definition of done
-====
-
 - Acceptance criteria met (UAT)
 - Code refactored for clarity
 - Framework code decoupled from ours
