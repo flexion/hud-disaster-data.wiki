@@ -1,3 +1,5 @@
 Welcome to the hud-disaster-data wiki!
 ----
-[Definition of done](Definition-of-done)
+- [Sonar](https://sonarqube.com/organizations/flexion/projects)
+- [Trello board](https://trello.com/b/hsLn76oA/scrum-development)
+- [Definition of done](Definition-of-done)
