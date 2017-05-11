@@ -12,7 +12,7 @@
 -
 ----
 ## Build/Test/Analyze/Deploy
--
+- sonarqube
 
 ----
 ## Staging
