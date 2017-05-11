@@ -9,9 +9,15 @@
   - will we be able to install new packages?
 
 ### Windows
+-
+----
+## Build/Test/Analyze/Deploy
+-
 
-## Build/Test/Deploy
-
+----
 ## Staging
+-
 
+----
 ## Production
+-
