@@ -13,4 +13,5 @@
 - Code quality checks passed
 - Load tests passed
 - Guides and training draft updated
-- Security & privacy gates passed 
+- Security & privacy gates passed
+- Tested in IE 11
