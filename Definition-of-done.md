@@ -14,4 +14,4 @@
 - Load tests passed
 - Guides and training draft updated
 - Security & privacy gates passed
-- Tested in IE 11
+- Tested in IE 11, Chrome, Firefox, Safari and ipad
