@@ -15,3 +15,4 @@
 - Guides and training draft updated
 - Security & privacy gates passed
 - Tested in IE 11, Chrome, Firefox, Safari and ipad
+- [Heuristic evaluation](https://en.wikipedia.org/wiki/Heuristic_evaluation) completed
