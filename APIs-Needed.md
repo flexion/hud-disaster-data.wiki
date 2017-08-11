@@ -1,4 +1,4 @@
-Cities
+Cities - GET /states/:state/cities
 ----
 ### Example response
 ```JSON
@@ -12,7 +12,9 @@ Get all cities for a state
 ### GET /states/:state/cities/:disasterId,:disasterId...
 Get cities for a state that were affected by the disaster ids specified
 
-Counties
+----
+
+Counties - GET /states/:state/counties
 ----
 ### Example response
 ```JSON
@@ -26,7 +28,9 @@ Get all counties for a state
 ### GET /states/:state/counties/:disasterId,:disasterId...
 Get all counties for a state that were affected by disaster ids specified
 
-Congressional Districts
+----
+
+Congressional Districts - GET /states/:state/districts
 ----
 ### Example response
 ```JSON
@@ -40,7 +44,9 @@ Get all congressional districts for a state
 ### GET /states/:state/districts/:disasterId,:disasterId...
 Get all congressional districts for a state that were affected by disaster ids specified
 
-Disaster Ids
+----
+
+Disaster Ids - GET /states/:state/disasters
 ----
 ### Example response
 ```JSON
@@ -56,8 +62,20 @@ Get all disaster ids for the counties specified
 ### GET /states/:state/disasters?districts=district1,district2
 Get all disaster ids for the districts specified
 
-Summary
 ----
+
+Summary - GET /applicants/summary
+----
+Get an applicant data summary
+### Query string params
+|param|value|
+|---|---|
+|state|Restrict summary to records in this state (optional)|
+|localeType|**city**, **county** or **district** (required if locales are present)|
+|locales|Comma separated list of locales specified by localeType (required if localeType is present)|
+|disasters|Comma separated list of disaster ids (optional)|
+|cols|Comma separated list of columns to summarize (required)|
+
 ### Example response
 ```JSON
 {
@@ -65,14 +83,24 @@ Summary
   "col2": 12
 }
 ```
-### GET /applicants/summary?state=CT&localeType=city|county|district&locales=locale,locale&disasters=id,id&cols=col1,col2
-Get an applicant data summary
 ### Notes
 - cols are required
 - if locales are provided then localeType is required
 
-Export
 ----
+
+Export - GET /applicants/export
+----
+Get an export of applicant data
+### Query string params
+|param|value|
+|---|---|
+|state|Restrict summary to records in this state (optional)|
+|localeType|**city**, **county** or **district** (required if locales are present)|
+|locales|Comma separated list of locales specified by localeType (required if localeType is present)|
+|disasters|Comma separated list of disaster ids (optional)|
+|cols|Comma separated list of columns to summarize (if no cols are provided then all cols will be returned in response objects)|
+
 ### Example response
 ```JSON
 [
@@ -86,13 +114,3 @@ Export
   }
 ]
 ```
-### GET /applicants/export?state=CT&localeType=city|county|district&locales=locale,locale&disasters=id,id&cols=col1,col2
-Get an export of applicant data
-### Notes
-- if locales are provided then localeType is required
-- if no cols are provided then all cols will be returned in response objects
-
-Questions for Paul
-----
-Will we only allow the user to select locales based on disasters selected on reports screen?
-
