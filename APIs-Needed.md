@@ -54,6 +54,13 @@ Disaster Ids
 
 Summary
 ----
+### Example response
+```JSON
+{
+  "col1": 0,
+  "col2": 12
+}
+```
 ### /applicants/summary?state=CT&localeType=city|county|district&locales=locale,locale&disasters=id,id&cols=col1,col2
 #### Required
 - cols
@@ -61,9 +68,23 @@ Summary
 
 Export
 ----
+### Example response
+```JSON
+[
+  {
+    "col1": 0,
+    "col2": 12
+  },
+  {
+    "col1": 2,
+    "col2": 24
+  }
+]
+```
 ### /applicants/export?state=CT&localeType=city|county|district&locales=locale,locale&disasters=id,id&cols=col1,col2
 #### Required
 - if locales are provided then localeType
+- if no cols are provided then all cols will be returned in response objects
 
 Questions
 ----
