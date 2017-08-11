@@ -95,4 +95,4 @@ Get an export of applicant data
 Questions for Paul
 ----
 Will we only allow the user to select locales based on disasters selected on reports screen?
-Will we only allow the user to select disasters based on locales selected on reports screen?
+
