@@ -65,6 +65,8 @@ Disaster Ids - GET /states/:state/disasters
     "7654321"
 ]
 ```
+### GET /states/:state/disasters
+Get all disaster ids
 ### GET /states/:state/disasters?cities=city1,city2
 Get all disaster ids for the cities specified
 ### GET /states/:state/disasters?counties=county1,county2
