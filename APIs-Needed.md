@@ -133,6 +133,6 @@ Authorization
 {
   "type": "HUD", // Grantee|HUD|Unauthorized
   "headquarters": true, // Only for HUD type
-  "disasterIds": [] // List of disaster ids
+  "disasterIds": [] // List of active disaster ids for user
 }
 ```
