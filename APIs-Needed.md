@@ -127,7 +127,7 @@ Get an export of applicant data
 ]
 ```
 
-Authorization
+Authorization (DRGR) - GET /user/:userId
 ----
 ```js
 {
