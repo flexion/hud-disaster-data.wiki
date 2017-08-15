@@ -129,7 +129,7 @@ Get an export of applicant data
 
 Authorization
 ----
-```JSON
+```js
 {
   "type": "HUD", // Grantee|HUD|Unauthorized
   "headquarters": true, // Only for HUD type
