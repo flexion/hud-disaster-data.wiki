@@ -1,13 +1,3 @@
-User disasters - GET /user/:id/disasters
-----
-### Example response
-```JSON
-[
-    "1234567",
-    "0123456"
-]
-```
-
 Cities - GET /states/:state/cities
 ----
 ### Example response
