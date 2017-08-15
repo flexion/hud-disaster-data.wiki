@@ -126,3 +126,13 @@ Get an export of applicant data
   }
 ]
 ```
+
+Authorization
+----
+```JSON
+{
+  type: 'Grantee|HUD|Unauthorized',
+  headquarters: true|false,
+  disasterIds: []
+}
+```
