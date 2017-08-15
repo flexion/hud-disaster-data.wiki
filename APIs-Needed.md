@@ -131,8 +131,8 @@ Authorization
 ----
 ```JSON
 {
-  type: 'Grantee|HUD|Unauthorized',
-  headquarters: true|false,
-  disasterIds: []
+  "type": "HUD", // Grantee|HUD|Unauthorized
+  "headquarters": true, // Only for HUD type
+  "disasterIds": [] // List of disaster ids
 }
 ```
