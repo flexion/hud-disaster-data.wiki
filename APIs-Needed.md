@@ -9,7 +9,7 @@ Cities - GET /states/:state/cities
 ```
 ### GET /states/:state/cities
 Get all cities for a state
-### GET /states/:state/cities/:disasterId,:disasterId...
+### **(May be needed in future)** GET /states/:state/cities/:disasterId,:disasterId...
 Get cities for a state that were affected by the disaster ids specified
 
 ----
@@ -25,7 +25,7 @@ Counties - GET /states/:state/counties
 ```
 ### GET /states/:state/counties
 Get all counties for a state
-### GET /states/:state/counties/:disasterId,:disasterId...
+### **(May be needed in future)** GET /states/:state/counties/:disasterId,:disasterId...
 Get all counties for a state that were affected by disaster ids specified
 
 ----
@@ -41,7 +41,7 @@ Congressional Districts - GET /states/:state/districts
 ```
 ### GET /states/:state/districts
 Get all congressional districts for a state
-### GET /states/:state/districts/:disasterId,:disasterId...
+### **(May be needed in future)** GET /states/:state/districts/:disasterId,:disasterId...
 Get all congressional districts for a state that were affected by disaster ids specified
 
 ----
@@ -101,7 +101,7 @@ Get an export of applicant data
 |localeType|**city**, **county** or **district** (required if locales are present)|
 |locales|Comma separated list of locales specified by localeType (required if localeType is present)|
 |disasters|Comma separated list of disaster ids (optional)|
-|cols|Comma separated list of columns to summarize (if no cols are provided then all cols will be returned in response objects)|
+|cols|Comma separated list of columns (if no cols are provided then all cols will be returned in response objects)|
 
 ### Example response
 ```JSON
