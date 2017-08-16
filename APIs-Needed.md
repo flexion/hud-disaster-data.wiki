@@ -126,3 +126,6 @@ Authorization (DRGR) - GET /user/:userId
   "disasterIds": [] // List of active disaster ids for user
 }
 ```
+- Grantee and HUD users can access the app.  All others are not authorized.
+- All authorized users can access the report tab.
+- If the user is a HUD headquarters user, then all disaster Ids are allowed for data export, otherwise use disasterId list to limit disaster Id selection on export screen.
