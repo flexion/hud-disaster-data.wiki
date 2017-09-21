@@ -62,7 +62,7 @@ Get all zip codes for a state that were affected by disaster ids specified
 
 ----
 
-Township - GET /states/:state/townships
+Townships - GET /states/:state/townships
 ----
 ### Example response
 ```JSON
@@ -78,7 +78,7 @@ Get all townships for a state that were affected by disaster ids specified
 
 ----
 
-Tract - GET /states/:state/tracts
+Tracts - GET /states/:state/tracts
 ----
 ### Example response
 ```JSON
