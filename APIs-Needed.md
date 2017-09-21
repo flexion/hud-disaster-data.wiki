@@ -46,6 +46,54 @@ Get all congressional districts for a state that were affected by disaster ids s
 
 ----
 
+Zip Codes - GET /states/:state/zipcodes
+----
+### Example response
+```JSON
+[
+    "52205",
+    "52505"
+]
+```
+### GET /states/:state/zipcodes
+Get all zip codes for a state
+### **(May be needed in future)** GET /states/:state/zipcodes/:disasterId,:disasterId...
+Get all zip codes for a state that were affected by disaster ids specified
+
+----
+
+Township - GET /states/:state/townships
+----
+### Example response
+```JSON
+[
+    "Texas City-League City",
+    "Houston"
+]
+```
+### GET /states/:state/townships
+Get all townships for a state
+### **(May be needed in future)** GET /states/:state/townships/:disasterId,:disasterId...
+Get all townships for a state that were affected by disaster ids specified
+
+----
+
+Tract - GET /states/:state/tracts
+----
+### Example response
+```JSON
+[
+    "542700",
+    "724500"
+]
+```
+### GET /states/:state/tracts
+Get all tracts for a state
+### **(May be needed in future)** GET /states/:state/tracts/:disasterId,:disasterId...
+Get all tracts for a state that were affected by disaster ids specified
+
+----
+
 Disaster Ids - GET /states/:state/disasters
 ----
 ### Example response
@@ -63,6 +111,12 @@ Get all disaster ids for the cities specified
 Get all disaster ids for the counties specified
 ### GET /states/:state/disasters?districts=district1,district2
 Get all disaster ids for the districts specified
+### GET /states/:state/disasters?zipcodes=zipcode1,zipcode2
+Get all disaster ids for the zip codes specified
+### GET /states/:state/disasters?townships=township1,township2
+Get all disaster ids for the townships specified
+### GET /states/:state/disasters?tracts=tract1,tract2
+Get all disaster ids for the tracts specified
 
 ----
 
@@ -73,7 +127,7 @@ Get an applicant data summary
 |param|value|
 |---|---|
 |state|Restrict summary to records in this state (optional)|
-|localeType|**city**, **county** or **district** (required if locales are present)|
+|localeType|**city**, **county**, **district**, **zipcode**, **township**, or **tract** (required if locales are present)|
 |locales|Comma separated list of locales specified by localeType (required if localeType is present)|
 |disasters|Comma separated list of disaster ids (optional)|
 |cols|Comma separated list of columns to summarize (required)|
@@ -98,7 +152,7 @@ Get an export of applicant data
 |param|value|
 |---|---|
 |state|Restrict summary to records in this state (optional)|
-|localeType|**city**, **county** or **district** (required if locales are present)|
+|localeType|**city**, **county**, **district**, **zipcode**, **township**, or **tract** (required if locales are present)|
 |locales|Comma separated list of locales specified by localeType (required if localeType is present)|
 |disasters|Comma separated list of disaster ids (optional)|
 |cols|Comma separated list of columns (if no cols are provided then all cols will be returned in response objects)|
