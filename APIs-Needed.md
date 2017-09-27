@@ -105,17 +105,17 @@ Disaster Ids - GET /states/:state/disasters
 ```
 ### GET /states/:state/disasters
 Get all disaster ids
-### GET /states/:state/disasters?localetype=city&locales=city1,city2
+### GET /states/:state/disasters?localeType=city&locales=city1,city2
 Get all disaster ids for the cities specified
-### GET /states/:state/disasters?localetype=county&locales=county1,county2
+### GET /states/:state/disasters?localeType=county&locales=county1,county2
 Get all disaster ids for the counties specified
-### GET /states/:state/disasters?localetype=congrdist&locales=dist1,dist2
+### GET /states/:state/disasters?localeType=congrdist&locales=dist1,dist2
 Get all disaster ids for the districts specified
-### GET /states/:state/disasters?localetype=zipcode&locales=zipcode1,zipcode2
+### GET /states/:state/disasters?localeType=zipcode&locales=zipcode1,zipcode2
 Get all disaster ids for the zip codes specified
-### GET /states/:state/disasters?localetype=township&locales=township1,township2
+### GET /states/:state/disasters?localeType=township&locales=township1,township2
 Get all disaster ids for the townships specified
-### GET /states/:state/disasters?localetype=tract&locales=tract1,tract2
+### GET /states/:state/disasters?localeType=tract&locales=tract1,tract2
 Get all disaster ids for the tracts specified
 
 ----
