@@ -130,7 +130,6 @@ Get an applicant data summary
 |localeType|**city**, **county**, **district**, **zipcode**, **township**, or **tract** (required if locales are present)|
 |locales|Comma separated list of locales specified by localeType (required if localeType is present)|
 |disasters|Comma separated list of disaster ids (optional)|
-|cols|Comma separated list of columns to summarize (required)|
 
 ### Example response
 ```JSON
@@ -155,7 +154,6 @@ Get an export of applicant data
 |localeType|**city**, **county**, **district**, **zipcode**, **township**, or **tract** (required if locales are present)|
 |locales|Comma separated list of locales specified by localeType (required if localeType is present)|
 |disasters|Comma separated list of disaster ids (optional)|
-|cols|Comma separated list of columns (if no cols are provided then all cols will be returned in response objects)|
 
 ### Example response
 ```JSON
