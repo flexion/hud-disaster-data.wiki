@@ -139,7 +139,6 @@ Get an applicant data summary
 }
 ```
 ### Notes
-- cols are required
 - if locales are provided then localeType is required
 
 ----
